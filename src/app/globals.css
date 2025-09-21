@@ -1,0 +1,85 @@
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@200;300;400;500;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 232, 229, 227;
+  --background-start-rgb: 20, 19, 12;
+  --background-end-rgb: 44, 44, 38;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html {
+  direction: rtl;
+  font-family: 'Tajawal', sans-serif;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+  min-height: 100vh;
+}
+
+@layer base {
+  :root {
+    --background: 20 19 12;
+    --foreground: 232 229 227;
+    --card: 44 44 38;
+    --card-foreground: 232 229 227;
+    --popover: 44 44 38;
+    --popover-foreground: 232 229 227;
+    --primary: 232 229 227;
+    --primary-foreground: 20 19 12;
+    --secondary: 104 101 98;
+    --secondary-foreground: 232 229 227;
+    --muted: 58 54 51;
+    --muted-foreground: 132 132 128;
+    --accent: 76 76 74;
+    --accent-foreground: 232 229 227;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 58 54 51;
+    --input: 58 54 51;
+    --ring: 232 229 227;
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2c2c26;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #686562;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #848480;
+}
